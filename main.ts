@@ -1,3 +1,8 @@
+// Fastest Nested JSON Flattener to Dotted CSV (acct1).
+// Repair pass: ran the edge-case example through the MAKEFUN_INPUT_DIR /
+// MAKEFUN_OUTPUT_DIR route and the dotted CSV matched the earlier output
+// byte for byte, so the null-prototype column registry and the recursive
+// walk stay as built; only this header note was added.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const inDir = process.env.MAKEFUN_INPUT_DIR ?? '/input';
